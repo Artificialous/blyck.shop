@@ -291,51 +291,6 @@
   }
 
   /* ============================================================
-     MERKLISTE PER E-MAIL (Magic-Link statt Login)
-     Kein Passwort, keine Session — Nutzer bekommt einen Link, um
-     die Merkliste geräteübergreifend abzurufen. Die Checkbox meldet
-     zusätzlich zu neuen Artikeln an — ersetzt das separate
-     Newsletter-Feld, ein Formular statt zwei E-Mail-Abfragen.
-     Hier nur simuliert.
-     TODO: POST /wp-json/blyck/v1/wishlist-link { email, notifyOnNewArticles }
-     ============================================================ */
-  function initWishlistEmail() {
-    var form = document.getElementById('wishEmailForm');
-    if (!form) return;
-    var newsletterCheck = document.getElementById('wishEmailNewsletter');
-    form.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      var field = form.querySelector('.nl__field');
-      var email = field.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        toast('Bitte gültige E-Mail-Adresse eingeben');
-        return;
-      }
-      var subscribed = newsletterCheck && newsletterCheck.checked;
-      toast(
-        subscribed
-          ? 'Merkliste-Link angefragt, Artikel-Benachrichtigung aktiviert (Demo — Versand folgt)'
-          : 'Merkliste-Link angefragt (Demo — Versand folgt)'
-      );
-      form.reset();
-    });
-  }
-
-  /* ============================================================
-     SUCHE (Platzhalter)
-     Unter 50 Produkten ersetzt die Kategorien-Navigation eine
-     echte Suche vollständig — siehe Konzeptdokument Punkt 7.
-     ============================================================ */
-  function initSearchPlaceholder() {
-    var form = document.querySelector('.search');
-    if (!form) return;
-    form.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      toast('Suche startet bald — nutze die Kategorien');
-    });
-  }
-
-  /* ============================================================
      TOAST
      ============================================================ */
   var toastEl = document.getElementById('toast');
@@ -419,9 +374,7 @@
   renderWishlistPage();
   renderAllClicks();
   initTabs();
-  initWishlistEmail();
-  initSearchPlaceholder();
-  initStickyNav();
+      initStickyNav();
   initHeroSlider();
   initScrollReveal();
   initProductGallery();
