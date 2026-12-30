@@ -7,6 +7,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ pageTitle }}</title>
+{%- if site.pinterestVerify %}
+<meta name="p:domain_verify" content="{{ site.pinterestVerify }}">
+{%- endif %}
 <meta name="description" content="{{ pageDescription }}">
 {%- if noIndex %}
 <meta name="robots" content="noindex, follow">
