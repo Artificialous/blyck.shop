@@ -7,13 +7,15 @@ layout: layout.njk
 navActive: magazin
 permalink: "artikel-{{ article.slug }}.html"
 eleventyComputed:
-  title: "{{ article.title }} — BLYCK Magazin"
-  description: "{{ article.teaser }}"
-  ogTitle: "{{ article.title }} — BLYCK Magazin"
-  ogDescription: "{{ article.teaser }}"
+  title: "{{ article.title | safe }} — BLYCK Magazin"
+  description: "{{ article.teaser | safe }}"
+  ogTitle: "{{ article.title | safe }} — BLYCK Magazin"
+  ogDescription: "{{ article.teaser | safe }}"
   ogType: "article"
   permalinkPath: "artikel-{{ article.slug }}.html"
 ---
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ article.title | dump | safe }},"description":{{ article.teaser | dump | safe }},"datePublished":"{{ article.date | isoDate }}","author":{"@type":"Organization","name":"BLYCK"},"mainEntityOfPage":"{{ site.domain }}/artikel-{{ article.slug }}.html"}</script>
+
 <div class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="index.html">Start</a>
@@ -39,6 +41,7 @@ eleventyComputed:
   <div class="container">
     <div class="article__cover">
       {%- if article.coverImage %}<img src="{{ article.coverImage }}" alt="{{ article.title }}" loading="lazy">{% else %}<svg class="ph ph--post"><use href="#{{ article.cover or 'p-photo' }}"/></svg>{% endif %}
+      {%- if article.coverAiBadge %}<img class="ai-badge" src="/assets/icons/ai-badge.svg" alt="KI-generiertes Bild">{% endif %}
     </div>
   </div>
 
@@ -76,7 +79,7 @@ eleventyComputed:
         </div>
         <p class="product__cat">{{ article.categoryKey | catLabel }}</p>
         <h3 class="post__title">Alle Empfehlungen für {{ article.categoryKey | catLabel }}</h3>
-        <p class="product__desc">Die komplette, handverlesene Liste — sortiert nach echten Klickzahlen, nicht nach gekauften Platzierungen.</p>
+        <p class="product__desc">Die komplette, handverlesene Liste — ausgewählt ohne gekaufte Platzierungen.</p>
         <a class="btn btn--primary btn--sm" href="index.html#empfehlungen">Zu den Empfehlungen</a>
       </article>
     </div>

@@ -2,7 +2,7 @@
 layout: layout.njk
 navActive: start
 title: "BLYCK — Handverlesene Produktempfehlungen"
-description: "Handverlesene Produktempfehlungen für Arbeitsplatz und Küche. Mit echten Klickzahlen statt gekaufter Sterne."
+description: "Handverlesene Produktempfehlungen für Arbeitsplatz und Küche. Ohne gekaufte Sterne und bezahlte Platzierungen."
 permalinkPath: ""
 ---
 {%- set heroP1 = "p1" | findProduct(collections.productsData) %}
@@ -53,22 +53,19 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
             <p class="hero__eyebrow">{{ heroP1.heroEyebrow }}</p>
             <h1 class="hero__title">{{ heroP1.heroTitle or heroP1.title }}</h1>
             <p class="hero__meta">{{ heroP1.heroMeta }}</p>
-            <p class="hero__price"><span>Ab</span> {{ heroP1.price }} €</p>
-            <a class="btn btn--primary" href="#empfehlungen">Empfehlungen ansehen</a>
+            <a class="btn btn--primary" href="produkt-{{ heroP1.slug }}.html">Zum Produkt</a>
           </div>
           <div class="hero__slide" data-slide="1">
             <p class="hero__eyebrow">{{ heroP3.heroEyebrow }}</p>
             <p class="hero__title">{{ heroP3.heroTitle or heroP3.title }}</p>
             <p class="hero__meta">{{ heroP3.heroMeta }}</p>
-            <p class="hero__price"><span>Ab</span> {{ heroP3.price }} €</p>
-            <a class="btn btn--primary" href="#empfehlungen">Empfehlungen ansehen</a>
+            <a class="btn btn--primary" href="produkt-{{ heroP3.slug }}.html">Zum Produkt</a>
           </div>
           <div class="hero__slide" data-slide="2">
             <p class="hero__eyebrow">{{ heroP6.heroEyebrow }}</p>
             <p class="hero__title">{{ heroP6.heroTitle or heroP6.title }}</p>
             <p class="hero__meta">{{ heroP6.heroMeta }}</p>
-            <p class="hero__price"><span>Ab</span> {{ heroP6.price }} €</p>
-            <a class="btn btn--primary" href="#empfehlungen">Empfehlungen ansehen</a>
+            <a class="btn btn--primary" href="produkt-{{ heroP6.slug }}.html">Zum Produkt</a>
           </div>
         </div>
         <div class="hero__dots" role="tablist" aria-label="Hero-Slides">
@@ -88,6 +85,7 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
         <p class="hero__eyebrow hero__eyebrow--dark">{{ heroP2.heroEyebrow }}</p>
         <h2 class="hero__promo-title">{{ heroP2.heroTitle or heroP2.title }}</h2>
         <p class="hero__meta hero__meta--dark">{{ heroP2.heroMeta }}</p>
+        <a class="btn btn--primary btn--sm" href="produkt-{{ heroP2.slug }}.html">Zum Produkt</a>
       </div>
     </aside>
   </div>
@@ -100,19 +98,15 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
   <div class="container trust__grid">
     <div class="trust__item">
       <svg class="ic ic--30"><use href="#i-shield"/></svg>
-      <div><strong>Ehrlich getestet</strong><small>Keine bezahlten Platzierungen</small></div>
+      <div><strong>Handverlesen</strong><small>Keine bezahlten Platzierungen</small></div>
     </div>
     <div class="trust__item">
-      <svg class="ic ic--30"><use href="#i-click"/></svg>
-      <div><strong>Echte Klickzahlen</strong><small>Beliebtheit statt Sternchen</small></div>
+      <svg class="ic ic--30"><use href="#i-check"/></svg>
+      <div><strong>Vor- und Nachteile</strong><small>Zu jedem Produkt</small></div>
     </div>
     <div class="trust__item">
       <svg class="ic ic--30"><use href="#i-tag"/></svg>
-      <div><strong>Preis mit Datum</strong><small>Stand jeder Empfehlung sichtbar</small></div>
-    </div>
-    <div class="trust__item">
-      <svg class="ic ic--30"><use href="#i-mail"/></svg>
-      <div><strong>Newsletter</strong><small>Einmal im Monat, sonst nichts</small></div>
+      <div><strong>Preis bei Amazon</strong><small>Immer aktuell dort prüfen</small></div>
     </div>
   </div>
 </section>
@@ -125,8 +119,7 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
       {%- for cat in categories %}
       {%- if cat.status == 'active' %}
       <li><a class="cats__item" href="?kategorie={{ cat.key }}#empfehlungen"><svg class="ic ic--34"><use href="#{{ cat.icon }}"/></svg><span>{{ cat.label }}</span><em class="cats__pill">{{ cat.key | catCount(collections.productsData) }}</em></a></li>
-      {%- else %}
-      <li><span class="cats__item is-soon"><svg class="ic ic--34"><use href="#{{ cat.icon }}"/></svg><span>{{ cat.label }}</span><em class="cats__soon">Bald verfügbar</em></span></li>
+      
       {%- endif %}
       {%- endfor %}
     </ul>
@@ -137,27 +130,27 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
 <section class="section section--tight reveal">
   <div class="container promos">
     <article class="promo reveal reveal--left">
-      <div class="promo__art promo__art--grey"><svg class="ph ph--promo-tile"><use href="#p-arm"/></svg></div>
+      <div class="promo__art promo__art--photo"><img src="assets/uploads/artikel-monitorarm-cover.jpg" alt="Monitorarm am Schreibtisch" loading="lazy"><img class="ai-badge" src="/assets/icons/ai-badge.svg" alt="KI-bearbeitetes Bild"></div>
       <div class="promo__body promo__body--grey">
-        <p class="promo__eyebrow">Bestseller</p>
+        <p class="promo__eyebrow">Guide</p>
         <h3 class="promo__title">Monitorarme im Vergleich</h3>
-        <a class="btn btn--primary btn--sm" href="#empfehlungen">Jetzt ansehen</a>
+        <a class="btn btn--primary btn--sm" href="artikel-monitorarme-im-vergleich.html">Zum Artikel</a>
       </div>
     </article>
     <article class="promo reveal">
-      <div class="promo__art promo__art--red"><svg class="ph ph--promo-tile"><use href="#p-grind"/></svg></div>
+      <div class="promo__art promo__art--photo"><img src="assets/uploads/artikel-espresso-cover.jpg" alt="Espressomaschine mit Tasse" loading="lazy"></div>
       <div class="promo__body promo__body--red">
-        <p class="promo__eyebrow">Neu</p>
+        <p class="promo__eyebrow">Guide</p>
         <h3 class="promo__title">Espresso ohne Kompromiss</h3>
-        <a class="btn btn--primary btn--sm" href="#empfehlungen">Jetzt ansehen</a>
+        <a class="btn btn--primary btn--sm" href="artikel-espresso-ohne-kompromiss.html">Zum Artikel</a>
       </div>
     </article>
     <article class="promo reveal reveal--right">
-      <div class="promo__art promo__art--lav"><svg class="ph ph--promo-tile"><use href="#p-lamp"/></svg></div>
+      <div class="promo__art promo__art--photo"><img src="assets/uploads/artikel-licht-cover.jpg" alt="Monitorlampe am Schreibtisch" loading="lazy"></div>
       <div class="promo__body promo__body--lav">
         <p class="promo__eyebrow">Guide</p>
         <h3 class="promo__title">Licht richtig einstellen</h3>
-        <a class="btn btn--primary btn--sm" href="#magazin">Zum Magazin</a>
+        <a class="btn btn--primary btn--sm" href="artikel-licht-richtig-einstellen.html">Zum Artikel</a>
       </div>
     </article>
   </div>
@@ -186,42 +179,11 @@ transform:translate({{ p.promoMoveX if p.promoMoveX is defined else 0 }}%, {{ p.
   </div>
 </section>
 
-<!-- ==================== MEISTGEKLICKT ==================== -->
-<section class="section section--band reveal" id="meistgeklickt">
-  <div class="container">
-    <div class="section__head">
-      <h2 class="section__title">Meistgeklickt diesen Monat</h2>
-      <div class="tabs" role="tablist" data-target="rankGrid">
-        <button class="tabs__btn is-active" data-filter="alle" role="tab" aria-selected="true">Alle</button>
-        {%- for cat in categories %}
-        {%- if cat.status == 'active' %}
-        <button class="tabs__btn" data-filter="{{ cat.key }}" role="tab" aria-selected="false">{{ cat.label }}</button>
-        {%- endif %}
-        {%- endfor %}
-      </div>
-    </div>
-
-    <div class="grid grid--6" id="rankGrid">
-      {%- for p in collections.topClicked %}
-      {% set rank = loop.index %}
-      {% include "product-card-rank.njk" %}
-      {%- endfor %}
-
-      <a class="ranktile" href="#empfehlungen">
-        <strong>Alle Empfehlungen</strong>
-        <span>Nach Beliebtheit sortiert</span>
-      </a>
-    </div>
-    <p class="disclosure">Werbung · Enthält Affiliate-Links</p>
-  </div>
-</section>
-
 <!-- ==================== MAGAZIN ==================== -->
 <section class="section reveal" id="magazin">
   <div class="container">
     <div class="section__head">
       <h2 class="section__title">Neueste Artikel</h2>
-      <a class="section__link" href="#magazin">Alle Artikel ansehen</a>
     </div>
 
     <div class="grid grid--3">

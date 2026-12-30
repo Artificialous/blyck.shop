@@ -6,10 +6,10 @@ pagination:
 layout: layout.njk
 permalink: "produkt-{{ product.slug }}.html"
 eleventyComputed:
-  title: "{{ product.title }} — BLYCK"
-  description: "{{ product.lead or product.shortDesc }}"
-  ogTitle: "{{ product.title }} — BLYCK"
-  ogDescription: "{{ product.lead or product.shortDesc }}"
+  title: "{{ product.title | safe }} — BLYCK"
+  description: "{{ product.lead or product.shortDesc | safe }}"
+  ogTitle: "{{ product.title | safe }} — BLYCK"
+  ogDescription: "{{ product.lead or product.shortDesc | safe }}"
   permalinkPath: "produkt-{{ product.slug }}.html"
   navActive: "{{ product.categoryKey }}"
 ---
@@ -58,10 +58,16 @@ eleventyComputed:
       <h1 class="pd__title">{{ product.title }}</h1>
       <p class="pd__lead">{{ product.lead }}</p>
 
+      {%- if product.baseClicks %}
       <p class="pd__pop pop"><svg class="ic ic--14"><use href="#i-click"/></svg><span data-clickcount="{{ product.id }}">{{ product.baseClicks | deNumber }}</span> Klicks diesen Monat</p>
+      {%- endif %}
 
+      {%- if product.price %}
       <p class="pd__price">{% if product.oldPrice %}<del>€ {{ product.oldPrice }}</del> {% endif %}€ {{ product.price }}</p>
       <p class="pd__price-note">Preis kann abweichen · Stand {{ product.priceDate }}</p>
+      {%- else %}
+      <p class="pd__price-note">Preis bei Amazon prüfen</p>
+      {%- endif %}
 
       <div class="pd__actions">
         <a class="btn btn--primary" href="{{ product.amazonLink or '#' }}" rel="nofollow sponsored noopener" data-offer="{{ product.id }}">Zum Angebot bei Amazon</a>
