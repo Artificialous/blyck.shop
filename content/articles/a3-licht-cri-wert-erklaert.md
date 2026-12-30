@@ -10,6 +10,8 @@ dateDay: "07"
 dateMonthYear: "Aug 2026"
 readTime: "4 Min. Lesezeit"
 cover: p-lamp
+coverImage: assets/uploads/artikel-cri-cover.jpg
+coverAiBadge: true
 teaser: "Lumen sagt, wie hell eine Lampe ist. CRI sagt, wie ehrlich sie Farben wiedergibt — und das ist am Schreibtisch oft die wichtigere Zahl."
 intro: "Bei Schreibtischlampen wird meist nach Helligkeit sortiert, gemessen in Lumen. Für die tatsächliche Belastung der Augen über einen ganzen Arbeitstag sind zwei andere Werte entscheidender: der Farbwiedergabeindex und die Lichtverteilung im Raum."
 published: true
@@ -25,4 +27,6 @@ sections:
     embedProductId: "p8"
   - heading: "4. Warmweiß am Abend, neutralweiß am Vormittag"
     text: "Die Farbtemperatur, gemessen in Kelvin, beeinflusst die Wachheit stärker als oft angenommen: kaltweißes Licht ab etwa 5000 Kelvin wirkt aktivierend und eignet sich für den Vormittag, warmweißes Licht unter 3000 Kelvin am Abend stört den Schlafrhythmus weniger. Eine dimmbare Lampe mit einstellbarer Farbtemperatur deckt beide Situationen ab, statt zwischen zwei Leuchten wechseln zu müssen."
+  - heading: "5. So viel Licht sollte auf dem Tisch ankommen"
+    text: "Für Büroarbeit am Bildschirm nennt die Arbeitsstättenregel ASR A3.4 mindestens 500 Lux und eine Farbwiedergabe von mindestens Ra 80. Die Regel gilt für Arbeitsstätten, ist zu Hause aber ein guter Anhaltspunkt. Eine Lux-Messung mit dem Smartphone ist ungenau, zeigt dir aber, ob du bei 100 oder bei 500 liegst."
 ---

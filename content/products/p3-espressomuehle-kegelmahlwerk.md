@@ -1,5 +1,5 @@
 ---
-heroEyebrow: Bestseller
+heroEyebrow: Für Espresso
 heroTitle: Espresso ohne Kompromiss
 heroMeta: Makro & Mikro | Präzise | Kegelmahlwerk
 heroImage: assets/uploads/esspressomuehle_kegelmahlwerk_img2.jpg
@@ -26,15 +26,15 @@ cardMoveX: 0
 cardMoveY: 0
 cardAiBadge: false
 icon: p-grind
-badge: Bestseller
+badge: ""
 categoryKey: kaffee
 title: Baratza Sette 270 Espressomühle Kegelmahlwerk, Makro- und Mikroeinstellung
 shortDesc: 30 Makrostufen plus ein stufenloser Mikro-Einstellring — grobe
   Umstellung und Feinjustierung in einem Gerät.
 baseClicks: 0
-price: 349,95
+price: ""
 oldPrice: ""
-priceDate: 10.08.2026
+priceDate: ""
 amazonLink: https://www.amazon.de/dp/B0CTTTF9ZV?tag=blyck21-21&linkCode=ll2&linkId=999d4a58c88ea3d96c966f7c91de6bee&ref_=as_li_ss_tl
 hasDetailPage: true
 lead: "Bei den meisten Mühlen ist der Mahlgrad entweder grob gerastert oder
@@ -51,7 +51,7 @@ pros:
     Abstufungsbereich ab
 cons:
   - 5 kg Eigengewicht, braucht einen festen Platz auf der Arbeitsfläche
-  - 349,95 € liegt deutlich über dem Einstiegssegment
+  - Deutlich teurer als Mühlen aus dem Einstiegssegment
 slug: espressomuehle-kegelmahlwerk
 permalink: false
 relatedIds:

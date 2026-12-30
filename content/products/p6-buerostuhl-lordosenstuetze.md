@@ -4,13 +4,13 @@ categoryKey: arbeitsplatz
 shortDesc: Stützt im unteren Rücken, ohne im Nacken zu drücken. Nach acht
   Stunden Sitzen der spürbare Unterschied.
 icon: p-chair
-badge: Meistgeklickt
-baseClicks: 2987
-price: 369,99
+badge: ""
+baseClicks: 0
+price: ""
 oldPrice: ""
-priceDate: 12.08.2026
+priceDate: ""
 amazonLink: https://www.amazon.de/dp/B0C3TNC785?tag=blyck21-21&linkCode=ll2&linkId=5d5f972a002ec5314988d48e535dd2bd&ref_=as_li_ss_tl
-heroEyebrow: Meistgeklickt
+heroEyebrow: Ergonomie
 heroTitle: Ruhiger sitzen, länger bleiben
 heroMeta: Selbstanpassende Lordosenstütze | 3D-Armlehnen | Bis 150 kg
 heroImage: assets/uploads/sihoo-doro-c300-ergonomischer-bürostuhl_img4.jpg
