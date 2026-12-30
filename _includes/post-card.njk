@@ -3,6 +3,7 @@
   <div class="post__media">
     <span class="datebadge"><strong>{{ a.dateDay }}</strong><small>{{ a.dateMonthYear }}</small></span>
     {%- if a.coverImage %}<img src="{{ a.coverImage }}" alt="{{ a.title }}" loading="lazy">{% else %}<svg class="ph ph--post"><use href="#{{ a.cover or 'p-photo' }}"/></svg>{% endif %}
+    {%- if a.coverAiBadge %}<img class="ai-badge" src="/assets/icons/ai-badge.svg" alt="KI-generiertes Bild">{% endif %}
   </div>
   <p class="product__cat">{{ a.categoryKey | catLabel }}</p>
   <h3 class="post__title">{{ a.title }}</h3>

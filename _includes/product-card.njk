@@ -11,10 +11,10 @@
     </button>
     {%- if p.hasDetailPage %}
     <a href="produkt-{{ p.slug }}.html" aria-label="Zur Produktseite: {{ p.title }}">
-      {%- if p.images and p.images.length %}<img src="{{ p.images[0].src }}" alt="{{ p.title }}" loading="lazy" style="{{ cardImgStyle }}">{% else %}<svg class="ph"><use href="#{{ p.icon }}"/></svg>{% endif %}
+      {%- if p.images and p.images.length %}<img src="{{ p.cardImage or p.images[0].src }}" alt="{{ p.title }}" loading="lazy" style="{{ cardImgStyle }}">{% else %}<svg class="ph"><use href="#{{ p.icon }}"/></svg>{% endif %}
     </a>
     {%- else %}
-      {%- if p.images and p.images.length %}<img src="{{ p.images[0].src }}" alt="{{ p.title }}" loading="lazy" style="{{ cardImgStyle }}">{% else %}<svg class="ph"><use href="#{{ p.icon }}"/></svg>{% endif %}
+      {%- if p.images and p.images.length %}<img src="{{ p.cardImage or p.images[0].src }}" alt="{{ p.title }}" loading="lazy" style="{{ cardImgStyle }}">{% else %}<svg class="ph"><use href="#{{ p.icon }}"/></svg>{% endif %}
     {%- endif %}
     {%- if p.cardAiBadge %}<img class="ai-badge" src="/assets/icons/ai-badge.svg" alt="KI-bearbeitetes Bild">{% endif %}
   </div>
@@ -23,8 +23,14 @@
   {%- if p.shortDesc %}
   <p class="product__desc">{{ p.shortDesc }}</p>
   {%- endif %}
+  {%- if p.baseClicks %}
   <p class="pop"><svg class="ic ic--14"><use href="#i-click"/></svg><span data-clickcount="{{ p.id }}">{{ p.baseClicks | deNumber }}</span> Klicks</p>
+  {%- endif %}
+  {%- if p.price %}
   <p class="price">{% if p.oldPrice %}<del>€ {{ p.oldPrice }}</del> {% endif %}€ {{ p.price }}</p>
   <p class="price__note">Preis kann abweichen · Stand {{ p.priceDate }}</p>
+  {%- else %}
+  <p class="price__note">Preis bei Amazon prüfen</p>
+  {%- endif %}
   <a class="btn btn--primary btn--block" href="{{ p.amazonLink or '#' }}" rel="nofollow sponsored noopener" data-offer="{{ p.id }}">Zum Angebot</a>
 </article>

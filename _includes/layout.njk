@@ -12,6 +12,10 @@
 <meta name="robots" content="noindex, follow">
 {%- endif %}
 
+{%- if not noIndex and permalinkPath is defined %}
+<link rel="canonical" href="{{ site.domain }}/{{ permalinkPath }}">
+{%- endif %}
+
 <meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ ogTitle or pageTitle }}">
@@ -78,28 +82,6 @@
       <span class="logo__word">BLYCK</span>
     </a>
 
-    <div class="search-wrap">
-      <form class="search" role="search">
-        <label class="search__cat">
-          <span class="sr-only">Kategorie wählen</span>
-          <select>
-            <option>Alle Kategorien</option>
-            {%- for cat in categories %}
-            {%- if cat.status == 'active' %}
-            <option>{{ cat.label }}</option>
-            {%- endif %}
-            {%- endfor %}
-          </select>
-          <svg class="ic ic--12"><use href="#i-chev-d"/></svg>
-        </label>
-        <input class="search__field" type="search" placeholder="Produkte suchen…" aria-label="Produkte suchen">
-        <button class="search__btn" type="submit" aria-label="Suchen">
-          <svg class="ic ic--18"><use href="#i-search"/></svg>
-        </button>
-      </form>
-      <p class="search-wrap__soon">Bald aktiv — bis dahin die Kategorien nutzen</p>
-    </div>
-
     <div class="account">
       <a class="account__item" href="wunschliste.html" id="wishlistLink">
         <span class="account__badge-wrap">
@@ -143,7 +125,9 @@
       <h4 class="footer__head">Kategorien</h4>
       <ul class="footer__list">
         {%- for cat in categories %}
-        <li><a href="{{ cat.status == 'active' and ('index.html?kategorie=' ~ cat.key ~ '#empfehlungen') or 'index.html#' }}"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>{{ cat.label }}</a></li>
+        {%- if cat.status == 'active' %}
+        <li><a href="index.html?kategorie={{ cat.key }}#empfehlungen"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>{{ cat.label }}</a></li>
+        {%- endif %}
         {%- endfor %}
       </ul>
     </div>
@@ -153,24 +137,9 @@
       <ul class="footer__list">
         <li><a href="impressum.html"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>Impressum</a></li>
         <li><a href="datenschutz.html"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>Datenschutzerklärung</a></li>
-        <li><a href="index.html#"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>Kontakt</a></li>
+        <li><a href="mailto:{{ site.email }}"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>Kontakt</a></li>
         <li><a href="wunschliste.html"><svg class="ic ic--12"><use href="#i-chev-r2"/></svg>Merkliste</a></li>
       </ul>
-    </div>
-
-    <div class="footer__col">
-      <h4 class="footer__head">Merkliste per E-Mail sichern</h4>
-      <p class="footer__text">Kein Passwort, nur ein Link für andere Geräte.</p>
-      <form class="nl" id="wishEmailForm">
-        <input class="nl__field" type="email" placeholder="Deine E-Mail-Adresse" aria-label="E-Mail für Merkliste-Link" required>
-        <button class="nl__btn" type="submit" aria-label="Merkliste-Link anfordern">
-          <svg class="ic ic--18"><use href="#i-send"/></svg>
-        </button>
-      </form>
-      <label class="check-row">
-        <input type="checkbox" id="wishEmailNewsletter">
-        <span>Auch benachrichtigen, wenn ein neuer Artikel erscheint</span>
-      </label>
     </div>
 
   </div>
