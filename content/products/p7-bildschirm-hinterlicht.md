@@ -20,10 +20,10 @@ categoryKey: licht
 title: AURORIONCG Bildschirm-Hinterlicht, app-gesteuert, USB-C, 3 Seiten für 24 Zoll
 shortDesc: RGBIC-LED-Streifen an drei Seiten der Monitorrückseite, gleicht die
   Farbe per Software laufend an den Bildschirminhalt an — für 24-Zoll-Monitore.
-baseClicks: 1106
-price: 24,99
+baseClicks: 0
+price: ""
 oldPrice: ""
-priceDate: 14.08.2026
+priceDate: ""
 amazonLink: https://www.amazon.de/dp/B0FDQ6RRMQ?tag=blyck21-21&linkCode=ll2&linkId=729c5ae1e95b9a336005886bff705fc4&ref_=as_li_ss_tl
 hasDetailPage: true
 lead: Der LED-Streifen sitzt an drei Seiten der Monitorrückseite (oben, links,
@@ -38,7 +38,7 @@ pros:
     Windows und macOS
   - Sieben zusätzliche Musik- und Szenenmodi, unabhängig vom Bildschirminhalt
     nutzbar
-  - Mit 24,99 € einer der günstigeren Einstiege in synchronisierte
+  - Einer der günstigeren Einstiege in synchronisierte
     Monitor-Beleuchtung
 cons:
   - Ersteinrichtung braucht eine Software-Installation — unter macOS zusätzlich

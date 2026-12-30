@@ -4,11 +4,11 @@ categoryKey: kaffee
 shortDesc: Schäumt und erwärmt Milch in einer Glaskanne — fünf Programme für
   heißen oder kalten Schaum sowie reines Erwärmen ohne Schaum.
 icon: p-drip
-badge: Reduziert
-baseClicks: 486
-price: 54,00
-oldPrice: 79,99
-priceDate: 17.08.2026
+badge: ""
+baseClicks: 0
+price: ""
+oldPrice: ""
+priceDate: ""
 amazonLink: https://www.amazon.de/ROMMELSBACHER-Milchaufsch%C3%A4umer-MS-625-elektrisch/dp/B0DDXVZ44C?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1QBBWLYDA0F4P&dib=eyJ2IjoiMSJ9.P7zc4pvEFjbttKgAl9xKj8u65WYUetSn48OaAMyf1Fk4p_YquxX9lfxKr0YZkFpL.6mBdqQr5jP5ZXHfMvGoZ7zd-rRPYRtsrmEO9_LC-10k&dib_tag=se&keywords=ROMMELSBACHER+MS+625+Milchaufsch%C3%A4umer&qid=1786982173&sprefix=rommelsbacher+ms+625+milchaufsch%C3%A4umer%2Caps%2C125&sr=8-4&ufe=app_do%3Aamzn1.fos.00b1ec55-3783-4b8e-9430-16820cd5ad16&linkCode=ll2&tag=blyck21-21&linkId=36c1eb073bfc6b11e278bee1ca41e7dd&ref_=as_li_ss_tl
 heroImage: ""
 heroAiBadge: false

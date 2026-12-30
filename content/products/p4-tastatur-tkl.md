@@ -4,11 +4,11 @@ categoryKey: arbeitsplatz
 shortDesc: 98-Tasten-Layout mit vollem Nummernblock, Gasket-Mount-Konstruktion
   und vorgeschmierten Cream-Switches für einen satten, gedämpften Anschlag.
 icon: p-key
-badge: Angebot
-baseClicks: 704
-price: 67,95
-oldPrice: 79,99
-priceDate: 14.08.2026
+badge: ""
+baseClicks: 0
+price: ""
+oldPrice: ""
+priceDate: ""
 amazonLink: https://www.amazon.de/dp/B0DWMX5TXV?tag=blyck21-21&linkCode=ll2&linkId=5f6f60ca18c96351185027aaa67938eb&ref_=as_li_ss_tl
 heroImage: ""
 heroAiBadge: true

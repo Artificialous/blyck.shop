@@ -1,5 +1,5 @@
 ---
-heroEyebrow: Neu im Test
+heroEyebrow: Neu dabei
 heroTitle: Monitorarm, der die Position hält
 heroMeta: Bis 9 kg | Zwei Gelenke | VESA 75/100
 heroImage: assets/uploads/monitorarm_productimg_2.jpg
@@ -24,15 +24,15 @@ cardMoveX: -5
 cardMoveY: 0
 cardAiBadge: true
 icon: p-arm
-badge: Reduziert
+badge: ""
 categoryKey: arbeitsplatz
 title: BONTEC Monitorarm Gasfeder, zwei Gelenke, VESA 75/100
 shortDesc: Trägt bis 9 kg, hält die Position auch nach Monaten. Der Punkt, an
   dem billigere Arme scheitern.
 baseClicks: 0
-price: 23,71
-oldPrice: 29,99
-priceDate: 04.08.2026
+price: ""
+oldPrice: ""
+priceDate: ""
 amazonLink: https://www.amazon.de/dp/B0CKPC6YM3?tag=blyck21-21&linkCode=ll2&linkId=011b8503b6f612e4afbf333aa2160d4a&ref_=as_li_ss_tl
 hasDetailPage: true
 lead: Trägt bis 9 kg und hält die Position auch nach Monaten täglicher Nutzung —

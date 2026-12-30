@@ -6,10 +6,10 @@ shortDesc: Doppelwandiger Edelstahl statt Glas — hält den Kaffee laut Herstel
   12 Tassen.
 icon: p-drip
 badge: ""
-baseClicks: 1621
-price: 149,90
+baseClicks: 0
+price: ""
 oldPrice: ""
-priceDate: 17.08.2026
+priceDate: ""
 amazonLink: https://www.amazon.de/Bodum-Kaffeebereiter-Doppelwandig-Edelstahl-Sp%C3%BClmaschinengeeignet/dp/B001AIDGR0?th=1&linkCode=ll2&tag=blyck21-21&linkId=b8447671ad76260bf8ceea6adafcb307&ref_=as_li_ss_tl
 heroImage: assets/uploads/bodum-doppelwandiger-frenchpress_columbia_img1.jpg
 heroAiBadge: false
@@ -24,7 +24,7 @@ images:
     moveX: 0
     moveY: -5
     aiBadge: true
-    src: assets/uploads/bodum-doppelwandiger-frenchpress_columbia_img2.png
+    src: assets/uploads/bodum-doppelwandiger-frenchpress_columbia_img2.jpg
 cardZoom: 140
 cardMoveX: -5
 cardMoveY: -5
@@ -46,7 +46,7 @@ pros:
   - Von Bodum, der Marke, die die French Press im Massenmarkt bekannt gemacht
     hat — breite Ersatzteilversorgung
 cons:
-  - Mit rund 150 € deutlich teurer als einfache French-Press-Modelle — selbst
+  - Deutlich teurer als einfache French-Press-Modelle — selbst
     Bodums eigene Glas-Variante Chambord kostet nur einen Bruchteil, dafür ohne
     die doppelwandige Isolierung
   - Mit 1,5 Litern für größere Runden gedacht — für eine Tasse allein
