@@ -46,9 +46,9 @@ collections:
 
       # ---------- 2. PREIS & LINK ----------
       - { label: "Klickzahl-Basiswert", name: "baseClicks", widget: "number", value_type: "int", default: 0 }
-      - { label: "Preis (nur Zahl, z. B. 89,00)", name: "price", widget: "string" }
+      - { label: "Preis (nur Zahl, z. B. 89,00)", name: "price", widget: "string", required: false }
       - { label: "Alter Preis (optional, für durchgestrichenen Preis)", name: "oldPrice", widget: "string", required: false }
-      - { label: "Preis-Stand (z. B. 06.08.2026)", name: "priceDate", widget: "string" }
+      - { label: "Preis-Stand (z. B. 06.08.2026)", name: "priceDate", widget: "string", required: false }
       - { label: "Amazon-Affiliate-Link", name: "amazonLink", widget: "string", required: false, hint: "Leer lassen, bis der echte PartnerNet-Link da ist. Ohne Link zeigt der Button nur eine Hinweismeldung." }
 
       # ---------- 3. HERO-KARUSSELL (nur bei den im Hero eingebundenen Produkten sichtbar, aktuell p1, p3, p6) ----------
@@ -171,6 +171,10 @@ collections:
             hint: "Blendet unten rechts das AI-MODIFIED-Badge ein, wenn dieses Bild auf der Detailseite als Hauptbild aktiv ist. Pflicht laut EU AI Act (Art. 50), wenn dieses Bild KI-generiert oder KI-bearbeitet ist."
 
       # ---------- 6. EMPFEHLUNGEN-KARTE — ZUSCHNITT (Produktkarte im Grid) ----------
+      - label: "Abweichendes Bild für die Karte (leer = erstes Bild der Detailseite)"
+        name: "cardImage"
+        widget: "image"
+        required: false
       - label: "Bildgröße auf der Karte in % (100 = zeigt das ganze Bild, unbeschnitten)"
         name: "cardZoom"
         widget: "number"
@@ -253,8 +257,9 @@ collections:
       - label: "Platzhalter-Titelbild (bis echtes Foto da ist)"
         name: "cover"
         widget: "select"
-        options: ["p-photo", "p-arm", "p-lamp", "p-grind"]
+        options: ["p-photo", "p-arm", "p-lamp", "p-grind", "p-drip"]
       - { label: "Titelbild (ersetzt das Platzhalter-Icon, sobald vorhanden)", name: "coverImage", widget: "image", required: false, hint: "Kein Amazon-Bild hochladen — nur eigene Fotos oder KI-generierte Bilder, die nicht vom Amazon-Foto abgeleitet sind." }
+      - { label: "Titelbild ist KI-generiert (Kennzeichnung anzeigen)", name: "coverAiBadge", widget: "boolean", default: false, required: false }
       - { label: "Teaser-Text (Kartenansicht auf der Startseite)", name: "teaser", widget: "text" }
       - { label: "Einleitung (erster Absatz im Artikel)", name: "intro", widget: "text" }
       - label: "Abschnitte"

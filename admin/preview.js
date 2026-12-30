@@ -220,7 +220,7 @@ var ProductPreview = createClass({
                     "p",
                     { className: "hero__price" },
                     h("span", {}, "Ab"),
-                    " " + (e.price || "0,00") + " €"
+                    e.price ? " " + e.price + " €" : " Preis bei Amazon prüfen"
                   )
                 )
               )
